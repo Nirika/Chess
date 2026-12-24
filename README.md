@@ -9,6 +9,7 @@ A Python-based chess project combining a chess game with move-data analysis and 
 - Analyzes White and Black moves.
 - Generates charts using Matplotlib and Seaborn.
 
+
 ## Technologies Used
 - Python 3.13
 - Pygame
