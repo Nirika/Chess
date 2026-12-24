@@ -1,0 +1,7 @@
+
+pygame
+python-chess
+pandas
+numpy
+matplotlib
+seaborn
