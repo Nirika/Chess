@@ -48,6 +48,7 @@ Generate charts:
 
 ### Player Move Count
 ![Player Moves](player_moves.png)
+![Player Moves](./player_moves.png)
 
 ### Move Sequence
 ![Move Sequence](move_sequence.png)
