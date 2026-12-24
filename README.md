@@ -43,3 +43,14 @@ Collect chess data:
 Generate charts:
 
     py -3.13 visualization.py
+
+    ## Project Visualizations
+
+### Player Move Count
+![Player Moves](player_moves.png)
+
+### Move Sequence
+![Move Sequence](move_sequence.png)
+
+### Player Move Distribution
+![Player Distribution](player_distribution.png)
